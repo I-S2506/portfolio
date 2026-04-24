@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/ishani-portfolio/static/css/main.7c14d995.css",
-    "main.js": "/ishani-portfolio/static/js/main.b2f9ec33.js",
-    "static/js/453.055b5739.chunk.js": "/ishani-portfolio/static/js/453.055b5739.chunk.js",
-    "static/media/ishani_singh.jpeg": "/ishani-portfolio/static/media/ishani_singh.49408edfa719149ce722.jpeg",
-    "index.html": "/ishani-portfolio/index.html",
-    "main.7c14d995.css.map": "/ishani-portfolio/static/css/main.7c14d995.css.map",
-    "main.b2f9ec33.js.map": "/ishani-portfolio/static/js/main.b2f9ec33.js.map",
-    "453.055b5739.chunk.js.map": "/ishani-portfolio/static/js/453.055b5739.chunk.js.map"
+    "main.css": "/portfolio/static/css/main.7c14d995.css",
+    "main.js": "/portfolio/static/js/main.0e538689.js",
+    "static/js/453.055b5739.chunk.js": "/portfolio/static/js/453.055b5739.chunk.js",
+    "static/media/ishani_singh.jpeg": "/portfolio/static/media/ishani_singh.49408edfa719149ce722.jpeg",
+    "index.html": "/portfolio/index.html",
+    "main.7c14d995.css.map": "/portfolio/static/css/main.7c14d995.css.map",
+    "main.0e538689.js.map": "/portfolio/static/js/main.0e538689.js.map",
+    "453.055b5739.chunk.js.map": "/portfolio/static/js/453.055b5739.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.7c14d995.css",
-    "static/js/main.b2f9ec33.js"
+    "static/js/main.0e538689.js"
   ]
 }
